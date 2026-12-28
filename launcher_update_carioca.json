@@ -1,1 +1,7 @@
-{"update":false,"version":"1.1.69","version_code":189,"update_url":"","sha256":""}
+{
+  "update": true,
+  "version": "1.1.79",
+  "version_code": 199,
+  "update_url": "https://github.com/pdeykerjose-sudo/Carioca-Brasil-Updates/releases/download/carioca-1.1.79/Carioca-Brasil-1.1.79-Firmada.apk",
+  "sha256": "8a48b2e5da26cc1d59b3add8049189d3ae9b0801e51f7759f3875e4f57243161"
+}
